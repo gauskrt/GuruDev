@@ -2041,3 +2041,8 @@ body > section, body > footer, .subpage-main > section { overflow-x: clip; }
   border: 0;
   background: transparent;
 }
+/* About card without portrait: wider, three short paragraphs */
+.hero-right { justify-content: center; }
+.about-card { max-width: 460px; }
+.about-card p { font-size: 1.15rem; line-height: 1.7; }
+.about-card p + p { margin-top: 0.9rem; }
