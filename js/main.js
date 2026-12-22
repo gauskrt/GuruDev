@@ -189,7 +189,7 @@ document.addEventListener('DOMContentLoaded', () => {
      4. SPLIT-FLAP DAY COUNTER
      ↓ EDIT THIS DATE — use the format YYYY-MM-DD
   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ */
-  const START_DATE = new Date('2022-01-01'); // ← This is my start date. The day when history started.
+  const START_DATE = new Date('2022-01-01T00:00:00+05:30'); // ← This is my start date. The day when history started. Midnight IST, so the count changes at 12 a.m. in India.
 
   class SplitFlapDigit {
     constructor(el) {
